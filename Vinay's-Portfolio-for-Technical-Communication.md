@@ -11,3 +11,9 @@ Here is my documentation
 ![sample alt text](https://github.com/vinay29kashyap/technical-writing-vinay/blob/main/content.png)
 
 [vinaysample@samplemail.com](mailto:vinaysample@samplemail.com)
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Esvq0MYiCuQ">
+         <img src="https://img.youtube.com/vi/Esvq0MYiCuQ/0.jpg" style="width:100%;">
+      </a>
+</div>
