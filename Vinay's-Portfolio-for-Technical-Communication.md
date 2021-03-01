@@ -13,7 +13,7 @@ Here is my documentation
 [vinaysample@samplemail.com](mailto:vinaysample@samplemail.com)
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=Esvq0MYiCuQ" target="_blank">
-         <img src="https://img.youtube.com/vi/Esvq0MYiCuQ/0.jpg" style="width:100%;">
+      <a href="https://www.youtube.com/watch?v=Esvq0MYiCuQ" >
+         <img src="https://img.youtube.com/vi/Esvq0MYiCuQ/0.jpg" target="_blank"style="width:100%;">
       </a>
 </div>
