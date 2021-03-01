@@ -1,3 +1,6 @@
+#Table of content
+1. [Title of My Sample Document](#Title-of-My-Sample-Document)
+
 # Title of My Sample Document
 ## Sub-Title
 Here is my documentation
