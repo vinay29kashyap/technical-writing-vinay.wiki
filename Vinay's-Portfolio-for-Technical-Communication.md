@@ -4,4 +4,5 @@ Here is my documentation
 |Col1|col2|Col3|
 ---|---|---
 |Col 1 text|col 2 text|col 3 text|
+
 ![sample alt text](https://github.com/vinay29kashyap/technical-writing-vinay/blob/main/content.png)
