@@ -6,3 +6,5 @@ Here is my documentation
 |Col 1 text|col 2 text|col 3 text|
 
 ![sample alt text](https://github.com/vinay29kashyap/technical-writing-vinay/blob/main/content.png)
+
+[vinaysample@samplemail.com](mailto:vinaysample@samplemail.com)
