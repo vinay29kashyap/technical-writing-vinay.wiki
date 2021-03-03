@@ -1,6 +1,6 @@
 # How to use Calculator mobile app
 This is a step-by-step instruction to using the Calculator mobile app to calculate the total amount of money you need to pay to order 1 cup of coffee and a sandwich. 
-## Prices:
+## Price Details:
 * Coffee: $1/cup
 * Sandwich: $2/sandwich
 ## How to add two numbers on the Calculator mobile app
