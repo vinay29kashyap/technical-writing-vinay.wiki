@@ -3,7 +3,7 @@
 Here, you will find a detailed list of features in a calculator app.
 ### Detailed overview
 You can you calculator to:
-* Add numbers
+* [Add numbers](https://github.com/vinay29kashyap/technical-writing-vinay/wiki/How-to-use-Calculator-mobile-app)
 * Multiply numbers
 * Subtract numbers
 * Divide numbers
